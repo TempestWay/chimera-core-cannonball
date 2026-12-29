@@ -2,7 +2,7 @@ from pathlib import Path
 import subprocess, sys, tempfile, zipfile, re
 base=Path(__file__).resolve().parent
 runner=Path(r'H:\EMULADORES\chimera Nightly 2026-12-12 (414da0c9)\bin\chimera-run.exe')
-core=Path(sys.argv[2]).resolve() if len(sys.argv)>2 else base/'build/CannonBall.chimeraCore'
+core=Path(sys.argv[2]).resolve() if len(sys.argv)>2 else base/'build/cannonball.chimeraCore'
 rom=Path(sys.argv[1]).resolve()
 def race(path,tag,fail=False):
     extra=['--settings','{"tracks":"japan"}'] if tag=='noJapan' else []

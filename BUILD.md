@@ -12,7 +12,7 @@ Os 23 ajustes ficam na criação do projeto. Play Game usa a configuração esco
 
 O arquivo CannonBall-0.2.0-source.zip da release contém o código do core e das dependências usadas. Extraia o arquivo preservando as pastas irmãs chimera-core-cannonball e Builds. Instale o Python 3.11 ou posterior e coloque o Zig 0.13.0 em Builds/cc/ziglang/zig.exe com a respectiva pasta lib.
 
-A partir da pasta chimera-core-cannonball, execute `python build.py`. O pacote ficará em `build/CannonBall.chimeraCore`. Use uma pasta build vazia ao trocar dependências, cabeçalhos ou flags de compilação.
+A partir da pasta chimera-core-cannonball, execute `python build.py`. O pacote ficará em `build/cannonball.chimeraCore`. Use uma pasta build vazia ao trocar dependências, cabeçalhos ou flags de compilação.
 
 - Builds/cannon-src contém o [CannonBall do Libretro](https://github.com/libretro/cannonball/tree/2e3aa8b7cc447e803be93b2222eacdfacd4e5ddc).
 - Builds/psych-kit contém os componentes usados do [miniBox](https://github.com/ToolAssisted-run/chimera-common-minibox/tree/d675069680e060c1307453bc2833b99f3006594e).

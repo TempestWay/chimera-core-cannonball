@@ -3,7 +3,7 @@ import json,sys,subprocess as sp,tempfile,struct
 from options import fps
 base=Path(__file__).resolve().parent
 runner=Path(r'H:\EMULADORES\chimera Nightly 2026-12-12 (414da0c9)\bin\chimera-run.exe')
-core=Path(sys.argv[2]).resolve() if len(sys.argv)>2 else base/'build/CannonBall.chimeraCore'
+core=Path(sys.argv[2]).resolve() if len(sys.argv)>2 else base/'build/cannonball.chimeraCore'
 rom=Path(sys.argv[1]).resolve()
 def play(name,settings,n,w,h):
     def run(*args):

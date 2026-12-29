@@ -18,7 +18,7 @@ files={'waterbox.config':config,
  'build.json':dict(version=config['version'],guestKit=dict(name='miniBox',commit='d675069680e060c1307453bc2833b99f3006594e'),
                    upstream=dict(name='libretro/cannonball',pin='2e3aa8b7cc447e803be93b2222eacdfacd4e5ddc'))}
 files['languages/en.json']['texts'].update(options.texts)
-with zipfile.ZipFile('build/CannonBall.chimeraCore','w',zipfile.ZIP_DEFLATED) as z:
+with zipfile.ZipFile('build/cannonball.chimeraCore','w',zipfile.ZIP_DEFLATED) as z:
  for name,data in files.items():z.writestr(name,json.dumps(data,indent=2))
  z.write('build/core.wbx','core.wbx')
  z.writestr('LICENSES.md','\n\n'.join(Path(f).read_text(encoding='utf8') for f in
