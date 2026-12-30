@@ -1,6 +1,6 @@
-**CannonBall para o Chimera**
+**Cannonball para o Chimera**
 
-Core experimental do [CannonBall](https://github.com/djyt/cannonball) **v0.3.4** para o [Chimera](https://github.com/ToolAssisted-run/chimera)\
+Core experimental do [Cannonball](https://github.com/djyt/cannonball) **v0.3.4** para o [Chimera](https://github.com/ToolAssisted-run/chimera)\
 Não ofereço suporte nem me responsabilizo pelo uso do código.
 
 `<YOUTUBE>`
